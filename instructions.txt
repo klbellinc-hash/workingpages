@@ -1,0 +1,23 @@
+=== Setup Instructions ===
+
+1. Upload ONLY index.php and .htaccess to your cPanel public_html folder
+   (Do NOT upload this instructions.txt file)
+
+2. Make sure your hosting has:
+   - PHP 7.4+ with cURL enabled
+   - .htaccess / mod_rewrite support (most cPanel hosts have this)
+
+3. Test by visiting: yourdomain.com/?email=test@example.com
+   - If working, it should redirect or show the landing page
+   - If you see a blank page, check PHP error logs
+
+4. Your links should use this format:
+   yourdomain.com/?email={{email}}
+
+   The {{email}} placeholder will be replaced with the target's email
+   when used in your email templates.
+
+Troubleshooting:
+- "500 Internal Server Error" → Check that .htaccess is supported
+- Blank page → Enable PHP error display temporarily
+- "Access Denied" → Make sure you include ?email= parameter
